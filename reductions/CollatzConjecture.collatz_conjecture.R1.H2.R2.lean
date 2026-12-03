@@ -43,3 +43,5 @@ theorem main : H1 → H2 → OMA.R_CollatzConjecture_collatz_conjecture_R1.H2 :=
     exact absurd hdvd (h2 bs hne hge hD)
 
 end OMA.R_CollatzConjecture_collatz_conjecture_R1_H2_R2
+
+-- retrigger check
